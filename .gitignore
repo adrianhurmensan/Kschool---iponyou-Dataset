@@ -1,0 +1,19 @@
+# Entornos virtuales (lo más importante)
+venv/
+.venv/
+env/
+algo.submission.demo/
+
+# Datos y archivos pesados
+*.csv
+*.xlsx
+*.sqlite3
+*.bz2
+*.parquet
+data/
+
+# Archivos de sistema y carpetas temporales
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
